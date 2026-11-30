@@ -1,0 +1,6 @@
+b618b891133f5c666210d3cb4febb057ea5f5928b4bf2f221bb62caa72fadbe7  gyrseek-v1.5.1-aarch64-apple-darwin.tar.gz
+30c8b13d8b42a15726e9e5722d3f246a20b172a5a3f2e66c76bf04a1d3ff936c  gyrseek-v1.5.1-aarch64-unknown-linux-gnu.tar.gz
+185a71e31406e028669a9d899759f64234e255df561a280b32608f16778bc131  gyrseek-v1.5.1-x86_64-apple-darwin.tar.gz
+8594eb60162000353e40d67efea884842f0bae06b239c5c9ee49f7e627b94c83  gyrseek-v1.5.1-x86_64-unknown-linux-gnu.tar.gz
+1e5fb3aedbb0abca64dc826b34dbcc2299ce8c175af9ba41b709ec7567f12375  gyrseek_1.5.1-1_amd64.deb
+dc205b6801ce530c449b9ae054ff4e4137960b6ac655e5186f99639c51bd90df  gyrseek_1.5.1-1_arm64.deb
